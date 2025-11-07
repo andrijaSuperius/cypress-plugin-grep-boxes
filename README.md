@@ -122,3 +122,5 @@ npx cypress open --env disableInitialAutoRun=true
 Feel free to open a pull request or drop any feature request or bug in the [issues](https://github.com/dennisbergevin/cypress-plugin-grep-boxes/issues).
 
 Please see more details in the [contributing doc](./CONTRIBUTING.md).
+
+1
